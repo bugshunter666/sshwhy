@@ -91,6 +91,8 @@ sshwhy --log /tmp/ssh-debug.txt --json
 Exit codes: `0` login succeeded, `1` a cause was found, `2` cause not recognised,
 `3` bad usage or no output to read.
 
+A usage error (an unknown flag, a missing required option) exits 3 as well: the parser's default of 2 is overridden so that 2 keeps its single meaning here.
+
 `--json` returns `code`, `confidence`, `cause`, `fix`, `evidence` (line number and text),
 `config` (the config files and patterns that applied), `client`, `server` and `success`.
 
