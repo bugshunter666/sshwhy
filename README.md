@@ -6,7 +6,7 @@ Explain why an SSH login failed, in one cause and one fix.
 pipx install git+https://github.com/bugshunter666/sshwhy
 ```
 
-A PyPI package is coming; until then install from the repository.
+There is no PyPI package. Install from the repository. The name is unclaimed on PyPI, not ours.
 
 ```
 $ sshwhy deploy@example.com
