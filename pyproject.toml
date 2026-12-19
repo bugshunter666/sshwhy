@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sshwhy"
+version = "0.1.0"
+description = "Explain why an SSH login failed, in one cause and one fix"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Ahmed Ayman" }]
+keywords = ["ssh", "openssh", "debug", "diagnostics", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.scripts]
+sshwhy = "sshwhy.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ahmedayman/sshwhy"
+
+[tool.setuptools]
+packages = ["sshwhy"]

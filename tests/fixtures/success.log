@@ -1,0 +1,9 @@
+OpenSSH_9.6p1 Ubuntu-3ubuntu13.5, OpenSSL 3.0.13 30 Jan 2024
+debug1: Connecting to deploy.example.com [203.0.113.10] port 22.
+debug1: Connection established.
+debug1: Authenticating to deploy.example.com:22 as 'deploy'
+debug1: Offering public key: /home/ahmed/.ssh/id_ed25519 ED25519 SHA256:AAAA explicit
+debug1: Server accepts key: /home/ahmed/.ssh/id_ed25519 ED25519 SHA256:AAAA explicit
+debug1: Authentication succeeded (publickey).
+Authenticated to deploy.example.com ([203.0.113.10]:22) using "publickey".
+debug1: channel 0: new session [client-session]

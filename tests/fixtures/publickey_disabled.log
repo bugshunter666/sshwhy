@@ -1,0 +1,8 @@
+OpenSSH_9.6p1 Ubuntu-3ubuntu13.5, OpenSSL 3.0.13 30 Jan 2024
+debug1: Connecting to old.example.com [203.0.113.55] port 22.
+debug1: Connection established.
+debug1: Authenticating to old.example.com:22 as 'admin'
+debug1: Authentications that can continue: keyboard-interactive,password
+debug1: Next authentication method: keyboard-interactive
+debug1: No more authentication methods to try.
+admin@old.example.com: Permission denied (keyboard-interactive,password).

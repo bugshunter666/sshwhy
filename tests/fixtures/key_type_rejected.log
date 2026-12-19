@@ -1,0 +1,8 @@
+OpenSSH_9.6p1 Ubuntu-3ubuntu13.5, OpenSSL 3.0.13 30 Jan 2024
+debug1: Connecting to legacy.example.com [203.0.113.44] port 22.
+debug1: Connection established.
+debug1: Authenticating to legacy.example.com:22 as 'deploy'
+debug1: Skipping ssh-rsa key /home/ahmed/.ssh/id_rsa: no mutual signature algorithm
+debug1: Next authentication method: publickey
+debug1: No more authentication methods to try.
+deploy@legacy.example.com: Permission denied (publickey).

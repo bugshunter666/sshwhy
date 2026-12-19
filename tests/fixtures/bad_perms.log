@@ -1,0 +1,11 @@
+OpenSSH_9.6p1 Ubuntu-3ubuntu13.5, OpenSSL 3.0.13 30 Jan 2024
+debug1: Reading configuration data /home/ahmed/.ssh/config
+debug1: /home/ahmed/.ssh/config line 9: Applying options for deploy.example.com
+debug1: Connecting to deploy.example.com [203.0.113.10] port 22.
+debug1: Connection established.
+debug1: Authenticating to deploy.example.com:22 as 'deploy'
+debug1: identity file /home/ahmed/.ssh/deploy_key type 3
+debug1: Load key "/home/ahmed/.ssh/deploy_key": bad permissions
+debug1: Next authentication method: publickey
+debug1: No more authentication methods to try.
+deploy@deploy.example.com: Permission denied (publickey).
