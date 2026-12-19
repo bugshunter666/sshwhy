@@ -54,16 +54,16 @@ log that prove it.
 ## Install
 
 ```
-pipx install sshwhy
+pipx install git+https://github.com/bugshunter666/sshwhy
 ```
 
 or, without pipx:
 
 ```
-python3 -m pip install --user sshwhy
+python3 -m pip install --user git+https://github.com/bugshunter666/sshwhy
 ```
 
-Requires Python 3.8 or newer and the `ssh` client on your PATH.
+Written for Python 3.8 or newer (run here on 3.10), and needs the `ssh` client on your PATH.
 
 ## Use it
 
@@ -95,9 +95,11 @@ Exit codes: `0` login succeeded, `1` a cause was found, `2` cause not recognised
 
 ## Supported OpenSSH output
 
-The parser targets OpenSSH client debug output, versions 7.4 through 10.x. Fixtures in
-`tests/fixtures/` cover the wording used by 8.9p1 and 9.6p1, which is what most current
-distributions ship.
+The parser is built against OpenSSH client debug output. The fixtures in `tests/fixtures/`
+cover the wording used by 8.9p1 and 9.6p1, which is what current Debian and Ubuntu ship, and
+those are the only two versions it has been checked against. Other releases may word the same
+events differently; when a log is not recognised `sshwhy` says so and exits `2` instead of
+guessing.
 
 Not supported: PuTTY, Dropbear's client, and Tectia. If a log comes from a version whose
 wording is not recognised, `sshwhy` says so and exits `2` rather than guessing.
