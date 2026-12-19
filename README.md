@@ -3,8 +3,10 @@
 Explain why an SSH login failed, in one cause and one fix.
 
 ```
-pipx install sshwhy
+pipx install git+https://github.com/bugshunter666/sshwhy
 ```
+
+A PyPI package is coming; until then install from the repository.
 
 ```
 $ sshwhy deploy@example.com
