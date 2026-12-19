@@ -6,17 +6,15 @@ Explain why an SSH login failed, in one cause and one fix.
 pipx install git+https://github.com/bugshunter666/sshwhy
 ```
 
-There is no PyPI package. Install from the repository. The name is unclaimed on PyPI, not ours.
+There is no PyPI package. The repository and its release are the only source; the name is
+unclaimed on PyPI, not ours.
 
 ```
-$ sshwhy deploy@example.com
 sshwhy 0.1.0
   deploy.example.com  client OpenSSH_9.6p1  server OpenSSH_8.9p1
 
 CAUSE
-  You offered 2 key(s) (/home/ahmed/.ssh/id_ed25519, /home/ahmed/.ssh/id_rsa) and the
-  server rejected every one. The keys reached the server, so this is a server-side
-  authorization problem, not a local one.
+  You offered 2 key(s) (/home/ahmed/.ssh/id_ed25519, /home/ahmed/.ssh/id_rsa) and the server rejected every one. The keys reached the server, so this is a server-side authorization problem, not a local one.
 
 FIX
   1. Confirm you are the user the key belongs to (the username in the error line).
@@ -31,6 +29,9 @@ FROM YOUR OUTPUT
 CONFIG THAT APPLIED
   /home/ahmed/.ssh/config line 4: *
 ```
+
+_Captured with `sshwhy --log tests/fixtures/keys_rejected.log`, one of the recorded OpenSSH fixtures in this repo._
+
 
 ## Why this exists
 
