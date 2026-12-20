@@ -12,7 +12,7 @@ There is no PyPI package. The repository and its release are the only source; th
 unclaimed on PyPI, not ours.
 
 ```
-sshwhy 0.1.0
+sshwhy 0.2.0
   deploy.example.com  client OpenSSH_9.6p1  server OpenSSH_8.9p1
 
 CAUSE
@@ -24,9 +24,9 @@ FIX
   3. Check the server's sshd_config for AllowUsers, AuthorizedKeysFile and PubkeyAuthentication.
 
 FROM YOUR OUTPUT
-     10  debug1: Offering public key: /home/ahmed/.ssh/id_ed25519 ED25519 SHA256:AAAA1111 explicit
-     12  debug1: Offering public key: /home/ahmed/.ssh/id_rsa RSA SHA256:BBBB2222 explicit
-     16  deploy@deploy.example.com: Permission denied (publickey).
+      7  debug1: Offering public key: /home/ahmed/.ssh/id_ed25519 ED25519 SHA256:AAAA1111 explicit
+      9  debug1: Offering public key: /home/ahmed/.ssh/id_rsa RSA SHA256:BBBB2222 explicit
+     12  deploy@deploy.example.com: Permission denied (publickey).
 
 CONFIG THAT APPLIED
   /home/ahmed/.ssh/config line 4: *
