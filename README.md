@@ -126,7 +126,7 @@ wording is not recognised, `sshwhy` says so and exits `2` rather than guessing.
 ## Development
 
 ```
-git clone https://github.com/ahmedayman/sshwhy
+git clone https://github.com/bugshunter666/sshwhy
 cd sshwhy
 python3 -m unittest discover -s tests
 ```
