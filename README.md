@@ -1,5 +1,7 @@
 # sshwhy
 
+[![test](https://github.com/bugshunter666/sshwhy/actions/workflows/test.yml/badge.svg)](https://github.com/bugshunter666/sshwhy/actions/workflows/test.yml)
+
 Explain why an SSH login failed, in one cause and one fix.
 
 ```
